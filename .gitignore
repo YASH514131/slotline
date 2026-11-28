@@ -35,3 +35,7 @@ target/
 /PROTOCOL.md
 /SECURITY.md
 /docs/
+
+# Skip test suites during scheduled showcase pushes
+**/test/
+**/tests/
